@@ -15,7 +15,7 @@ import (
 )
 
 func OpenConnection() *gorm.DB {
-	dialect := postgres.Open("host=localhost user=haris dbname=belajar_golang_gorm port=5432 sslmode=disable")
+	dialect := postgres.Open("host=localhost user=dbUser dbname=belajar_golang_gorm port=5432 sslmode=disable")
 	db, err := gorm.Open(dialect, &gorm.Config{
 		TranslateError: true,                                // mengubah error database menjadi error gorm untuk siap digunakan di error handling
 		Logger:         logger.Default.LogMode(logger.Info), // belajar logger di gorm
